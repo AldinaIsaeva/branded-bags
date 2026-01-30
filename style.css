@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bag {
+    width: 1700px;
+    height: 2200px;
+    /* border: 2px solid red; */
+    margin: 0 auto;
+    background-color: #FAF3E0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.wawa {
+    width: 400px;
+}
+
+.buy {
+    translate: 0.6s all ease;
+    width: 140px;
+    height: 30px;
+    border: 2px solid blue;
+    background-color: blue;
+    color: white;
+    border-radius: 5px;
+    font-size: 18px;
+    margin-left: 220px;
+}
+
+.buy:hover {
+    transform: scale(1.1);
+}
